@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Genz's Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Checkout</h1>
+    <section class="checkout-section">
+
+    <h2>Order Summary</h2>
+
+    <div id="checkout-items"></div>
+
+    <h3 id="checkout-total">Total: ₹0</h3>
+
+</section>
+<section class="customer-details">
+
+    <h2>Customer Details</h2>
+
+    <form id="customer-form">
+
+        <input type="text" id="customer-name" placeholder="Full Name" required>
+
+<input type="email" id="customer-email" placeholder="Email Address" required>
+
+<textarea id="customer-address" placeholder="Delivery Address" required></textarea>
+
+<button type="submit">Place Order</button>
+
+    </form>
+
+</section>
+<script src="js/checkout.js"></script>
+</body>
+</html>
